@@ -18,6 +18,6 @@ I am a PhD student in Urban Systems at NYU Tandon, advised by [Debra Laefer](htt
 
 - Academic page, with publications and CV: [phbui.github.io/academic](https://phbui.github.io/academic/)
 - Portfolio, with everything else: [phbui.github.io](https://phbui.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/phi-bui/) · bilphui@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/phi-bui/) · phi.bui@nyu.edu
 
 The pinned repos below are the ones that best represent this. The rest is older coursework and hackathon builds.
